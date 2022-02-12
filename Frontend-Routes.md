@@ -1,9 +1,9 @@
 # `/`
 ### For Logged Out Users:
-This page displays a landing page. The nav bar at the top displays the site logo and prompts users to sign up, log in, or try out the site with a Demo profile. The splash page explains the purpose of this website. Underneath, users may preview some of the latest Scraps that have been posted. Clicking on each of these Scraps will route users to `/scraps/:scrapId` where they may view the post as a logged-out user. The sidebar of the `/` page displays user information, but as a logged-out user, this will be replaced with additional prompts to log in or sign up.
+This page displays a landing page. The nav bar at the top displays the site logo and prompts users to sign up, log in, or try out the site with a Demo profile. The splash page explains the purpose of this website. Underneath, users may preview some of the latest Scraps that have been posted. Clicking on each of these Scraps will route users to `/scraps/:scrapId` where they may view the post as a logged-out user. As a logged-out user, the sidebar will not be rendered.
 
 ### For Logged In Users:
-The page will render similarly to logged out users. However, the user information sidebar will be populated with a greeting message "Hello, `username`!", under which user-specific information will be displayed. Eventually this will include notifications and message alerts for logged-in users.
+The page will render similarly to logged out users. However, the sidebar will be populated with a greeting message "Hello, `username`!", under which user-specific information will be displayed, such as activity feed. Eventually this will include notifications and message alerts for logged-in users.
 * `GET /`
 
 
@@ -31,7 +31,7 @@ Users will be redirected to the `/` page.
 
 # `/scraps`
 ### For Logged Out Users:
-This page displays posted Scraps in reverse chronological order. Clicking on any of the scraps will redirect users to the `/scraps/:scrapId` route.
+This page displays posted Scraps in reverse chronological order (most recently uploaded scraps first). Clicking on any of the scraps will redirect users to the `/scraps/:scrapId` route.
 * `GET /scraps`
 
 ### For Logged In Users:
