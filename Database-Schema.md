@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/89601983/153723008-7c00c405-845f-4df9-9fe2-7fef0f0c5d1a.png)
+![](https://user-images.githubusercontent.com/89601983/153765976-a2ae87a7-9282-4772-be3c-9c276df241da.png)
 
 ### `users`
 | column name     | data type    | details                  |
@@ -36,10 +36,18 @@
 | fiberContent    | varchar      |                          |
 | yardage         | int          | not null                 |
 | allergens       | varchar      |                          |
+| swapTargetId    | int          | not null                 |
 | createdAt       | timestamp    | not null                 |
 
 * `userId` references `users` table
 * `yarnWeightId` references `yarnWeights` table
+* `swapTargetId` references `swapTargets` table
+
+### `scrapTargets`
+| column name     | data type    | details                  |
+| ---             | ---          | ---                      |
+| id              | int          | not null, pk, increment  |
+| name            | varchar      | not null                 |
 
 ### `comments`
 | column name     | data type    | details                  |
