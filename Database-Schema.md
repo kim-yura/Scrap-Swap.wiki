@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/89601983/153765976-a2ae87a7-9282-4772-be3c-9c276df241da.png)
+![](https://user-images.githubusercontent.com/89601983/153908531-971e1770-4924-47dc-a702-4ce530dc9532.png)
 
 ### `users`
 | column name     | data type    | details                  |
@@ -7,6 +7,7 @@
 | username        | varchar      | not null, unique         |
 | hashedPassword  | varchar      | not null                 |
 | email           | varchar      | not null, unique         |
+| profilePicUrl   | varchar      |                          |
 | createdAt       | timestamp    | not null                 |
 
 
@@ -31,7 +32,7 @@
 | id              | int          | not null, pk, increment  |
 | userId          | int          | not null, foreign key    |
 | title           | varchar      | not null                 |
-| imagePath       | varchar      |                          |
+| imageUrl        | varchar      |                          |
 | yarnWeightId    | int          | not null, foreign key    |
 | fiberContent    | varchar      |                          |
 | yardage         | int          | not null                 |
