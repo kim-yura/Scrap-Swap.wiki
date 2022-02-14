@@ -17,6 +17,7 @@ Scrap Swap is a hub for yarny crafters to meet up and swap scraps! Sometimes, we
   * Fiber content
   * Yardage/meterage
   * Allergens (e.g.: comes from cat-friendly home)
+  * Swap target (e.g.: looking to trade, exchange for covering postage, completely free)
 * Logged in users can edit and delete their own Scraps.
 * All users can view posted Scraps.
 
@@ -50,4 +51,5 @@ Scrap Swap is a hub for yarny crafters to meet up and swap scraps! Sometimes, we
   * Fiber content
   * Yardage/meterage
   * Allergens (e.g.: comes from cat-friendly home)
+  * Swap target (e.g.: looking to trade, exchange for covering postage, completely free)
 * Messaging Capabilities: Users can message one another in private messages
