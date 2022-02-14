@@ -1,4 +1,4 @@
-# `/`
+## `/`
 ### For Logged Out Users:
 This page displays a landing page. The nav bar at the top displays the site logo and prompts users to sign up, log in, or try out the site with a Demo profile. The splash page explains the purpose of this website. Underneath, users may preview some of the latest Scraps that have been posted. Clicking on each of these Scraps will route users to `/scraps/:scrapId` where they may view the post as a logged-out user. As a logged-out user, the sidebar will not be rendered.
 
@@ -7,7 +7,7 @@ The page will render similarly to logged out users. However, the sidebar will be
 * `GET /`
 
 
-# `/login`
+## `/login`
 ### For Logged Out Users:
 This page displays a log in form.
 * `GET /login`
@@ -18,7 +18,7 @@ Users will be redirected to the `/` page.
 * `GET /login`
 
 
-# `/signup`
+## `/signup`
 ### For Logged Out Users:
 This page displays a sign up form.
 * `GET /signup`
@@ -29,7 +29,7 @@ Users will be redirected to the `/` page.
 * `GET /login`
 
 
-# `/scraps`
+## `/scraps`
 ### For Logged Out Users:
 This page displays posted Scraps in reverse chronological order (most recently uploaded scraps first). Clicking on any of the scraps will redirect users to the `/scraps/:scrapId` route.
 * `GET /scraps`
@@ -39,7 +39,7 @@ This page displays posted Scraps in reverse chronological order. Clicking on any
 * `GET /scraps`
 
 
-# `/scraps/create`
+## `/scraps/create`
 ### For Logged Out Users:
 Users will be redirected to the `/login` page.
 * `GET /scraps/create`
@@ -50,7 +50,7 @@ This page displays a form with which users can post their own Scraps. Posting th
 * `POST /scraps`
 
 
-# `/scraps/:scrapId`
+## `/scraps/:scrapId`
 ### For Logged Out Users:
 This page displays the posted Scrap.
 * `GET /scraps/:scrapId`
@@ -60,21 +60,21 @@ This page displays the posted Scrap. Additionally, if the session user owns this
 * `GET /scraps/:scrapId`
 
 
-# `/scraps/:scrapId/edit`
+## `/scraps/:scrapId/edit`
 ### For Logged In Users Who Own This Scrap:
 This page displays a form with which users can edit their Scrap post. Upon successful edit, the user will be redirected to that Scrap post at `/scraps/:scrapId`.
 * `GET /scraps/:scrapId/edit`
 * `POST /scraps/:scrapId/edit`
 
 
-# `/scraps/:scrapId/delete`
+## `/scraps/:scrapId/delete`
 ### For Logged In Users Who Own This Scrap:
 This page displays a confirmation form for the deletion process. Upon successful deletion, the user will be redirected to their user profile page.
 * `GET /scraps/:scrapId/delete`
 * `POST /scraps/:scrapId/delete`
 
 
-# `/users/:userId`
+## `/users/:userId`
 ### For Logged Out Users
 This page displays the user profile for user `userId`. Scraps posted by this user will be available to browse. Many of the functionalities, such as following, messaging, will be unavailable to logged out users.
 * `GET /users/:userId`
@@ -88,11 +88,11 @@ This page displays the user's profile page. Scraps posted by this user will be a
 * `GET /users/:userId`
 
 
-# `/users/:userId/followers`
+## `/users/:userId/followers`
 This page displays the followers of the user `userId`. Both logged out and logged in users will see the followers. For logged in users, they will also be able to follow the user `userId` using a `follow` button on the page.
 * `GET /users/:userId/followers`
 
 
-# `/users/:userId/following`
+## `/users/:userId/following`
 This page displays other users that user `userId` follow. Both logged out and logged in users will see the followers. For logged in users who are visiting their own following page, they will be able to unfollow other users using a `unfollow` button next to each of these users.
 * `GET /users/:userId/following`
