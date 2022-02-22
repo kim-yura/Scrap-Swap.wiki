@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/89601983/153908531-971e1770-4924-47dc-a702-4ce530dc9532.png)
+![Database Schema](https://user-images.githubusercontent.com/89601983/155236765-7fc14493-2eab-4d3b-b973-438700e7a62a.png)
 
 ### `users`
 | column name     | data type    | details                  |
@@ -8,6 +8,7 @@
 | hashedPassword  | varchar      | not null                 |
 | email           | varchar      | not null, unique         |
 | profilePicUrl   | varchar      |                          |
+| bio             | varchar      |                          |
 | createdAt       | timestamp    | not null                 |
 
 
@@ -38,13 +39,14 @@
 | yardage         | int          | not null                 |
 | allergens       | varchar      |                          |
 | swapTargetId    | int          | not null                 |
+| colors          | varchar      | not null                 |
 | createdAt       | timestamp    | not null                 |
 
 * `userId` references `users` table
 * `yarnWeightId` references `yarnWeights` table
 * `swapTargetId` references `swapTargets` table
 
-### `scrapTargets`
+### `swapTargets`
 | column name     | data type    | details                  |
 | ---             | ---          | ---                      |
 | id              | int          | not null, pk, increment  |
@@ -56,6 +58,7 @@
 | id              | int          | not null, pk, increment  |
 | scrapId         | int          | not null, foreign key    |
 | userId          | int          | not null, foreign key    |
+| reply           | int          |                          |
 | content         | varchar      | not null                 |
 | createdAt       | timestamp    | not null                 |
 
@@ -65,11 +68,10 @@
 ### `likes`
 | column name     | data type    | details                  |
 | ---             | ---          | ---                      |
+| id              | int          | not null, pk, increment  |
 | userId          | int          | not null, foreign key    |
 | scrapId         | int          | foreign key              |
-| commentId       | int          | foreign key              |
 | createdAt       | timestamp    | not null                 |
 
 * `userId` references `users` table
 * `scrapId` references `scraps` table
-* `commentId` references `comments` table
