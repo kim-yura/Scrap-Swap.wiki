@@ -1,27 +1,38 @@
 ## API-Routes
 This web app uses the following API routes to dynamically update the page with user-provided data.
 
-## Scraps
-* All users may view existing Scraps either as a collection or as a single Scrap.
-  * `GET /api/scraps`
-  * `GET /api/scraps/:scrapId`
-* Logged in users may create a new Scrap, or edit/delete one of their own Scraps.
-  * `POST /api/scraps/`
-  * `PUT /api/scraps/:scrapId`
-  * `DELETE /api/scraps/:scrapId`
-
-## Comments
-* Logged in users may create a new comment on an existing Scrap, or edit/delete one of their own comments.
-  * `POST /api/comments/:commentId`
-  * `PUT /api/comments/:commentId`
-  * `DELETE /api/comments/:commentId`
-
-## Likes
-* Logged in users may like a Scrap post or comment with visible confirmation without causing a refresh/redirect.
-  * `POST /api/stories/:storyId/likes`
-  * `POST /api/comments/:commentId/likes`
+## Users
+* Authenticated users may view user profiles.
+  * `GET /api/users/:userId/`
+* Authenticated users may edit their own user profiles.
+  * `PUT /api/users/`
 
 ## Follows
-* Logged in users may Follow or un-Follow another user with visible confirmation without causing a refresh/redirect.
-  * `POST /api/users/:userId/follows`
-  * `DELETE /api/users/:userId/follows/:followId`
+* Authenticated users may follow other users, or unfollow users they already follow.
+  * `POST /api/users/follow/`
+  * `DELETE /api/users/follow/`
+
+## Scraps
+* All users may view existing Scraps.
+  * `GET /api/scraps/`
+* Authenticated users may create a new Scrap, or edit / delete one of their own Scraps.
+  * `POST /api/scraps/`
+  * `PUT /api/scraps/`
+  * `DELETE /api/scraps/`
+
+## Images
+* Authenticated users may upload images, either in Scrap posts or in their user profile.
+  * `POST /api/images/`
+
+## Comments
+* Authenticated users may comment on existing Scraps, either by starting a new comment thread or by replying to an existing comment. Authenticated users may also edit / delete comments that they have previously made.
+  * `GET /api/comments/`
+  * `POST /api/comments/`
+  * `PUT /api/comments/`
+  * `DELETE /api/comments/`
+
+## Likes
+* Authenticated users may like a Scrap post with visible confirmation without causing a refresh/redirect. Authenticated users may also unlike Scrap posts that they have previously liked. Each Scrap post will also display the total number of likes received.
+  * `GET /api/likes/`
+  * `POST /api/likes/`
+  * `DELETE /api/likes/`
