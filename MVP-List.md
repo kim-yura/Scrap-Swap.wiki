@@ -3,53 +3,61 @@ Scrap Swap is a hub for yarny crafters to meet up and swap scraps! Sometimes, we
 ## 1. Hosting on Heroku
 
 ## 2. New account creation, log in, log out, and guest/demo login
-* Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like posting a scrap for swap, saving a swap, leaving a comment, following other users, and sending messages to users).
-* Logged in users are directed to the homepage with an indication that they have successfully logged in (navbar).
-* Logged out users are directed to a landing page with splash, recently posted Scraps and their comments, and a prompt to log in or sign up in the navbar.
+* Users can login to an existing account, sign up for a new account, and log out of a session.
+* Users can use a demo login to try out the site.
+* Users cannot use certain features without logging in (e.g. posting a Scrap, liking a Scrap, leaving a comment, or following other users).
+* Upon logged in, authenticated users are directed to the homepage with an indication that they have successfully logged in in the navbar.
+* Upon logging out, users are directed to the homepage with login/sign up options in the navbar.
 
-## Scraps
-* Logged in users can post Scraps with the following info:
+## 3. Scraps
+* Authenticated users can post Scraps with the following information:
   * Title
   * Image
   * Yarn weight
+  * Colors
   * Fiber content
-  * Yardage/meterage
-  * Allergens (e.g.: comes from cat-friendly home)
-  * Swap target (e.g.: looking to trade, exchange for covering postage, completely free)
-* Logged in users can edit and delete their own Scraps.
+  * Yardage
+  * Household allergens
+  * Swap target
+  * Optional text box for more information
+* Authenticated users can edit and delete their own Scraps.
 * All users can view posted Scraps.
 
-## Comments
-* Logged in users can post comments on scraps.
-* Logged in users can edit and delete their own comments.
-* All users can view comments on scraps.
 
-## Likes
-* Logged in users can like scraps and comments.
-* Logged in users can remove their own likes from scraps and comments.
-* All users can see how many users have liked a scrap or comment.
+## 4. Comments
+* Authenticated users can post comments on Scraps, or reply to existing comments.
+* Authenticated users can edit and delete their own comments.
+* All users can view comments left on Scraps.
 
-## Follows
-* Logged in users can follow other users.
-  * Recent Scraps posted by followed users will be displayed in the user's sidebar.
 
-## Production README
+## 5. Likes
+* Authenticated users can like or unlike posted Scraps.
+* Authenticated users can view Scraps that they have liked.
+* All users can see the number of likes left on a Scrap.
+
+
+## 6. Follows
+* Authenticated users can follow or unfollow other users.
+* Recent Scraps posted by followed users will be rendered on the home page.
+* Users may view lists of followers and accounts followed.
+
+
+## 7. Search
+* All users may use the Search feature to filter through posted Scraps.
+* Search parameters include:
+  * Text search, querying through Scrap titles and text content;
+  * Yarn weight;
+  * Color(s);
+  * Minimum yardage;
+  * Swap target;
+  * Household allergens, including cats, dogs, and others (text field)
+
+
+## 8. Production README
 * Brief explanation of what the app is and does.
-* How to start development environment
 * Technologies used
+* How to get started
 * Link to live site
-* Link to Wiki docs
-* Discussion of two features that show off the developer's technical abilities
-* Discussion of both challenges faced and the way the team solved them
-* Code snippets to highlight the best code
-
-## Bonus Features
-* Search Capabilities: Provide search feature based on any of the Scrap details:
-  * Yarn weight
-  * Fiber content
-  * Yardage/meterage
-  * Allergens (e.g.: comes from cat-friendly home)
-  * Swap target (e.g.: looking to trade, exchange for covering postage, completely free)
-* Messaging Capabilities: Users can message one another in private messages
+* Links to Wiki docs
+* Brief discussion of Features
+* Project conclusion
