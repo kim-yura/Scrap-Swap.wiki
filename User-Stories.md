@@ -7,8 +7,8 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 * User will login via email and password.
 * User will login via `/login` route.
 * User will be redirected to the `/` homepage.
-* If the user doesn't exist yet, display the message `Invalid Login`.
-* If the user enters the wrong password, display the message `Invalid Login`.
+* If the user doesn't exist yet, display an error message.
+* If the user enters the wrong password, display an error message.
 
 ### Acceptance criteria
 
@@ -17,10 +17,10 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
     * **Then** there will be a login form with an email and password field and a "Login" button to submit the form.
 
   * **When** I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
-    * **Then** at the top of the form, I will see a red message `Invalid Login: Please try again.`
+    * **Then** at the top of the form, I will see an error message displayed.
 
   * **When** I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
-    * **Then** at the top of the form, I will see a red message `Invalid Login: Please try again.`
+    * **Then** at the top of the form, I will see an error message displayed.
 
   * **When** I try to fill out the form with a valid email and password and press Enter or press the "Login" button
     * **Then** I will be redirected to the homepage at the `/` route.
@@ -57,10 +57,10 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 * User will register via `/signup` route.
 * User will be redirected to the `/` homepage with a personalized feed.
 * Users will signup using an email, username, and password.
-* If the password does not match password requirements, display the message `Invalid password`.
-* If the password does not match the confirm password, display the message `Passwords do not match`.
-* If the email provided exists in the database, display the message `This email address is unavailable`.
-* If the username provided exists in the database, display the message `Username is unavailable`.
+* If the password does not match password requirements, display an error message.
+* If the password does not match the confirm password, display display an error message.
+* If the email provided exists in the database, display display an error message.
+* If the username provided exists in the database, display display an error message.
 
 ### Acceptance criteria
 
@@ -69,22 +69,22 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
     * **Then** there will be a signup form with an email, password, and confirm password field and a "Sign Up" button to submit the form.
 
   * **When** I try to fill out the form with a password that does not match password requirements and press Enter or press the "Sign Up" button
-    * **Then** at the top of the form, I will see a red message `Invalid password`.
+    * **Then** at the top of the form, I will see a red error message.
 
   * **When** I try to fill out the form with a password and a confirm password that do not match, and press Enter or press the "Sign Up" button
-    * **Then** at the top of the form, I will see a red message `Passwords must match!`.
+    * **Then** at the top of the form, I will see a red error message.
 
   * **When** I try to fill out the form with an email address that already exists in the database and press Enter or press the "Sign Up" button
-    * **Then** at the top of the form, I will see a red message `Existing account found with provided email address`.
+    * **Then** at the top of the form, I will see a red error message.
 
   * **When** I try to fill out the form with an invalid email address and press Enter or press the "Sign Up" button
-    * **Then** at the top of the form, I will see a red message `Invalid email address`.
+    * **Then** at the top of the form, I will see a red error message.
 
   * **When** I try to fill out the form with a username that already exists in the database and press Enter or press the "Sign Up" button
-    * **Then** at the top of the form, I will see a red message `Username is unavailable`.
+    * **Then** at the top of the form, I will see a red error message.
 
   * **When** I have an empty field and press Enter or press the "Sign Up" button
-    * **Then** at the top of the form, I will see a red message `Please provide valid email address, username, and password`.
+    * **Then** at the top of the form, I will see a red error message.
 
 ***
 
@@ -93,17 +93,13 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 As a **signed out user**, I want to **be able to access the home page of ScrapSwap**, so that I can **see a generic feed of recently uploaded Scraps**.
 
 * User accesses the feed via the `/` route.
-* User will see 10 most recently uploaded Scraps.
-* User will be able to use the search bar to browse through specific search queries of Scraps.
+* User will see a small gallery of recently uploaded Scraps.
 
 ### Acceptance criteria
 
 1. **Given** that I'm a signed out user...
   * **When** I'm on the `/` route
-    * **Then** I will see a generic feed of recently uploaded Scraps, a navbar with options to post and sign in/sign up, and a search bar to filter Scraps by search queries.
-
-  * **When** I submit a search form,
-    * **Then** I will be redirect to a page displaying Scraps filtered by that query, or an advanced search/filter page.
+    * **Then** I will see a generic feed of recently uploaded Scraps, and a navbar with options to post and sign in/sign up.
 
   * **When** I click on the Post button on the navbar,
     * **Then** I will be redirected to a Sign In/Sign Up page.
@@ -124,17 +120,13 @@ As a **signed out user**, I want to **be able to access the home page of ScrapSw
 As a **signed in user**, I want to **be able to access the home page of ScrapSwap**, so that I can **see a personalized feed of Scraps posted by other accounts that I follow**.
 
 * User accesses the feed via the `/` route.
-* User will see 10 most recently uploaded Scraps posted by accounts that they follow.
-* User will be able to use the search bar to browse through specific search queries of Scraps.
+* User will see a small gallery of recently uploaded Scraps posted by accounts that they follow.
 
 ### Acceptance criteria
 
 1. **Given** that I'm a signed in user...
   * **When** I'm on the `/` route
-    * **Then** I will see a feed containing Scraps posted by other accounts that I follow, a navbar with options to post, sign out, or go into account settings, and a search bar to browse through specific search queries of Scraps.
-
-  * **When** I submit a search form,
-    * **Then** I will be redirect to a page displaying Scraps filtered by that query, or an advanced search/filter page.
+    * **Then** I will see a feed containing Scraps posted by other accounts that I follow, a navbar with options to post, sign out, or go into account settings.
 
   * **When** I click on the Post button on the navbar,
     * **Then** I will be redirected to the `/scraps/create` route.
@@ -163,10 +155,10 @@ As an **authorized user**, I want to **be able to create new Scraps, edit my pub
 
 1. **Given** that I'm a logged-in user...
 * **When** I'm on the `/users/:userId` route,
-  * **Then** there will be a list of Scraps that I have published, with an `edit` and `delete` button for each Scraps, and a `create` button to create a new Scraps.
+  * **Then** there will be a list of Scraps that I have published.
 
 * **When** I click the `create` button to create a new Scrap,
-  * **Then** I will be redirected to the `/scraps/create` route, where I can fill out a form to create a new Scraps.
+  * **Then** I will be redirected to the `/scraps/create` route, where I can fill out a form to create a new Scrap.
 
 * **When** I click the `edit` button for a Scrap,
   * **Then** I will be redirected to the `/scraps/:scrapId/edit` route.
